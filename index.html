@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오프라인 메모</title>
+  <!-- ① 앱 정보(manifest) 연결 -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0F3D3E">
+  <!-- 아이폰용 아이콘 -->
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📝 오프라인 메모</h1>
+    <span id="status">확인 중...</span>
+  </header>
+
+  <main>
+    <div class="input-row">
+      <input id="memoInput" type="text" placeholder="메모를 입력하세요">
+      <button id="addBtn">추가</button>
+    </div>
+    <ul id="memoList"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
